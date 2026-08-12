@@ -152,7 +152,7 @@ Four canonical styles, picked per tier via `tiers[i].style`. Default mapping if 
 
 `rx = 6` on all card rects.
 
-**Focal styling note:** the focal tier's accent treatment cascades — its bucket text and its example-value lines render in accent. Other field values (tool/format/writer) stay muted; only the bucket name and the example payload carry the focal signal so the tier card doesn't fully drown in coral.
+**Focal styling note:** the focal tier's accent treatment cascades — its bucket text and its example-value lines render in accent. Other field values (tool/format/writer) stay muted; only the bucket name and the example payload carry the focal signal so the tier card doesn't fully drown in amber.
 
 ### 2.4 Promotion arcs (over the top of the tiers)
 

@@ -4,21 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Diagram</title>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --color-paper:   #f5f5f5;   /* white-smoke */
-      --color-ink:     #2d3142;   /* jet-black */
-      --color-muted:   #4f5d75;   /* blue-slate */
-      --color-accent:  #eb6c36;   /* atomic-tangerine */
-      --font-sans:     'Geist', system-ui, sans-serif;
-      --font-serif:    'Instrument Serif', serif;
+      --color-paper:   #fafafa;   /* paper */
+      --color-ink:     #0a0a0a;   /* ink */
+      --color-muted:   #737373;   /* muted */
+      --color-accent:  #a65f00;   /* accent */
+      --font: 'Inter', system-ui, sans-serif;
       --font-mono:     'Geist Mono', ui-monospace, monospace;
     }
 
     body {
-      font-family: var(--font-sans);
+      font-family: var(--font);
       background: var(--color-paper);
       color: var(--color-ink);
       min-height: 100vh;
@@ -41,9 +40,9 @@
     }
 
     h1 {
-      font-family: var(--font-serif);
+      font-family: var(--font);
       font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
-      font-weight: 400;
+      font-weight: 600;
       letter-spacing: -0.02em;
       line-height: 1.15;
       color: var(--color-ink);
@@ -63,19 +62,19 @@
       <title id="[diagram-slug]-title">[Diagram title]</title>
       <desc id="[diagram-slug]-desc">[One sentence describing what the diagram shows]</desc>
       <defs>
-        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
-        <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#eb6c36"/></marker>
+        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#737373"/></marker>
+        <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#a65f00"/></marker>
         <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
 
         <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
         <!--
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-          <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          <circle cx="1" cy="1" r="0.9" fill="rgba(10,10,10,0.10)"/>
         </pattern>
         -->
       </defs>
 
-      <rect width="100%" height="100%" fill="#f5f5f5"/>
+      <rect width="100%" height="100%" fill="#fafafa"/>
       <!-- <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/> -->
 
       <!-- Draw arrows first, then nodes. Replace with your content. -->

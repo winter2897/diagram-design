@@ -310,10 +310,10 @@ Either chip may be omitted (e.g., a sink node has only an input chip; a source-o
 
 | Code | Color | Meaning |
 |------|-------|---------|
-| `WB` | `#6e6479` (mauve) | Web / Public data |
-| `DB` | `#5e7a9b` (steel-blue) | Dataset / Raw file |
-| `TB` | `#b8915a` (amber) | Table / Analysis-ready |
-| `FL` | `#9c6b50` (sienna) | File / Report / Export |
+| `WB` | `#733e0a` (mauve) | Web / Public data |
+| `DB` | `#f0b100` (steel-blue) | Dataset / Raw file |
+| `TB` | `#d08700` (amber) | Table / Analysis-ready |
+| `FL` | `#894b00` (sienna) | File / Report / Export |
 | `LS` | `#4a7c59` (forest) | Live stream / Event |
 
 Text inside chip: white, `eyebrow` role at 5px, weight 700.

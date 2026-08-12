@@ -5,12 +5,12 @@
 Use **Org Chart** instead of **Tree** when the nodes are people, agents, teams, roles, or accountable owners. A tree shows generic hierarchy. An org chart shows responsibility, invocation paths, and coverage gaps.
 
 ## Layout conventions
-- Root owner or front door at top center. Use one coral focal node for the person/team/agent that receives ambiguous work.
+- Root owner or front door at top center. Use one amber focal node for the person/team/agent that receives ambiguous work.
 - Tier 1 nodes are departments, pods, queues, or primary routing buckets. Keep them horizontally aligned.
 - Tier 2 nodes are responsible owners or specialists. If there are more than 8 specialists, group them under pod nodes instead of making one giant row.
 - Use orthogonal connectors: vertical drop from parent → horizontal bus → vertical drops to children. No diagonal lines.
 - Each node should answer three questions when space allows:
-  1. **Name** — human-readable role/person/agent in Geist sans.
+  1. **Name** — human-readable role/person/agent in Inter sans.
   2. **How to invoke** — Slack handle, queue, issue prefix, or trigger in Geist Mono.
   3. **Scope** — 2–4 terse ownership words, not a paragraph.
 - Show non-Slack / not-yet-live owners with dashed optional styling rather than hiding them. Missing routes are operationally important.
@@ -27,7 +27,7 @@ Use **Org Chart** instead of **Tree** when the nodes are people, agents, teams, 
 - Max visible org nodes: 12. If more, create an overview org chart plus separate detail charts per pod.
 - Max depth: 4 tiers.
 - Max direct reports under one parent: 5. If there are more, introduce grouping nodes.
-- Max coral nodes: 1. The org chart's job is clarity, not highlighting everything.
+- Max amber nodes: 1. The org chart's job is clarity, not highlighting everything.
 - Max side callouts: 2.
 
 ## Anti-patterns

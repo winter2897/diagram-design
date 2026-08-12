@@ -40,14 +40,13 @@ FONT_ATTR_RE = re.compile(
 )
 
 ALLOWED_FONTS = {
-    "instrument serif",
-    "geist",
+    "inter",
     "geist mono",
     "system-ui",
     "sans-serif",
-    "serif",
     "monospace",
     "ui-monospace",
+    "menlo",
 }
 CSS_FONT_KEYWORDS = {"inherit", "initial", "revert", "revert-layer", "unset"}
 

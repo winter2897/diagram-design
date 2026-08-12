@@ -444,23 +444,22 @@ GALLERY_TEMPLATE = """<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Icon library · Diagram Design</title>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --color-paper:   #f5f5f5;
-      --color-paper-2: #ececec;
-      --color-ink:     #2d3142;
-      --color-muted:   #4f5d75;
-      --color-soft:    #7a8399;
-      --color-rule:    rgba(45,49,66,0.12);
-      --color-accent:  #eb6c36;
-      --font-sans:     'Geist', system-ui, sans-serif;
-      --font-serif:    'Instrument Serif', serif;
-      --font-mono:     'Geist Mono', ui-monospace, monospace;
+      --color-paper:   #fafafa;
+      --color-paper-2: #f5f5f5;
+      --color-ink:     #0a0a0a;
+      --color-muted:   #737373;
+      --color-soft:    #a1a1a1;
+      --color-rule:    rgba(10,10,10,0.12);
+      --color-accent:  #a65f00;
+      --font: 'Inter', system-ui, sans-serif;
+      --font-mono: 'Geist Mono', ui-monospace, monospace;
     }
     body {
-      font-family: var(--font-sans);
+      font-family: var(--font);
       background: var(--color-paper);
       color: var(--color-ink);
       min-height: 100vh;
@@ -478,9 +477,9 @@ GALLERY_TEMPLATE = """<!DOCTYPE html>
       margin-bottom: 0.75rem;
     }
     h1 {
-      font-family: var(--font-serif);
+      font-family: var(--font);
       font-size: clamp(1.75rem, 3vw + 1rem, 2.5rem);
-      font-weight: 400;
+      font-weight: 600;
       letter-spacing: -0.02em;
       line-height: 1.1;
       margin-bottom: 0.5rem;
@@ -493,7 +492,7 @@ GALLERY_TEMPLATE = """<!DOCTYPE html>
     }
     .cat { margin-top: 2.5rem; }
     .cat h2 {
-      font-family: var(--font-serif);
+      font-family: var(--font);
       font-size: 1.25rem;
       font-weight: 400;
       margin-bottom: 1rem;

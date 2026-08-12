@@ -7,12 +7,12 @@
 - Layer height 56–72px, width typically 800–880px inside a 1000px viewBox.
 - Each row contains (left→right):
   1. **Index tag** on the far left (`L3`, `07`, `APPLICATION`) — Geist Mono 8–9px eyebrow.
-  2. **Layer name** slightly right of center-left — Geist 14–16px 600.
+  2. **Layer name** slightly right of center-left — Inter 14–16px 600.
   3. **Sublabel / note** on the far right — Geist Mono 9–10px muted.
-- Border between layers: 1px hairline `rgba(45,49,66,0.12)`. Outer silhouette 1px ink or muted.
+- Border between layers: 1px hairline `rgba(10,10,10,0.12)`. Outer silhouette 1px ink or muted.
 - Fills: either alternating subtle shades (paper / paper-2) OR all paper with hairline dividers. Pick one and hold it.
 - Direction indicator on the LEFT margin (outside the stack): small up/down arrow + Geist Mono label (`abstraction ↑`, `packets ↓`).
-- Coral on **one** focal layer (stroke + subtle tint fill) — the bottleneck, the pay-rent layer, the one under discussion.
+- Amber on **one** focal layer (stroke + subtle tint fill) — the bottleneck, the pay-rent layer, the one under discussion.
 
 ## Anti-patterns
 - Layers that aren't actually hierarchical (use swimlane or architecture).
