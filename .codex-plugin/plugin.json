@@ -6,8 +6,8 @@
     "name": "Cathryn Lavery",
     "url": "https://github.com/cathrynlavery"
   },
-  "homepage": "https://github.com/cathrynlavery/diagram-design",
-  "repository": "https://github.com/cathrynlavery/diagram-design",
+  "homepage": "https://github.com/winter2897/diagram-design",
+  "repository": "https://github.com/winter2897/diagram-design",
   "license": "MIT",
   "keywords": [
     "diagrams",
@@ -31,7 +31,7 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://github.com/cathrynlavery/diagram-design",
+    "websiteURL": "https://github.com/winter2897/diagram-design",
     "defaultPrompt": [
       "Make an architecture diagram of my app.",
       "Create a flowchart for this decision process.",

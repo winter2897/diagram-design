@@ -90,7 +90,7 @@ All 27 diagrams ship in three variants: minimal light, minimal dark, and full-ed
 **Pi:**
 
 ```bash
-pi install https://github.com/cathrynlavery/diagram-design
+pi install https://github.com/winter2897/diagram-design
 ```
 
 Run `/reload` in an open Pi session. Pi makes the skill available for matching diagram requests; use `/skill:diagram-design` to invoke it explicitly. Pi also loads the `/export-diagram` prompt template.
@@ -98,16 +98,16 @@ Run `/reload` in an open Pi session. Pi makes the skill available for matching d
 **Claude Code:**
 
 ```
-/plugin marketplace add cathrynlavery/diagram-design
+/plugin marketplace add winter2897/diagram-design
 /plugin install diagram-design@diagram-design
 ```
 
-**Claude Cowork:** Customize → Directory → Plugins → **+** → paste `cathrynlavery/diagram-design` → Sync, then install from the Personal list.
+**Claude Cowork:** Customize → Directory → Plugins → **+** → paste `winter2897/diagram-design` → Sync, then install from the Personal list.
 
 **Codex:**
 
 ```
-npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
+npx skills add https://github.com/winter2897/diagram-design --skill diagram-design
 ```
 
 ### Editable install
@@ -115,7 +115,7 @@ npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-d
 Managed installs are convenient, but changes to `references/style-guide.md` may be replaced by package updates. Clone the repo and install the local path if you plan to customize the style guide:
 
 ```bash
-git clone git@github.com:cathrynlavery/diagram-design.git ~/code/diagram-design
+git clone git@github.com:winter2897/diagram-design.git ~/code/diagram-design
 
 # Pi: register the checkout as a local package
 pi install ~/code/diagram-design
